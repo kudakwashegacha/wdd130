@@ -305,6 +305,10 @@ main h1 {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
+.trips-grid > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
 .trips-grid article {
     padding: 15px;
     border: 1px solid #ddd;
@@ -348,4 +352,6 @@ main h1 {
         .trips-grid {
             grid-template-columns: 1fr;
         }
+
+
     }
